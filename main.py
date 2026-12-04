@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: 0BSD
+# SPDX-License-Identifier: MIT
 """Undervisited Radar: rank the next Roblox breakout.
 
 Reads one snapshot (JSON) and writes a ranked list of at most 10 eligible
